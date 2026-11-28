@@ -1,0 +1,16 @@
+,caida_auc
+Shipping Mode,0.0825
+Days for shipment (scheduled),0.0733
+hora,0.0487
+Order Region,0.0025
+Type,0.0015
+Product Price,0.001
+Order Country,0.001
+dow,0.0007
+Order Item Quantity,0.0005
+Department Name,0.0003
+Category Name,0.0002
+Order Item Discount Rate,0.0001
+mes,-0.0005
+Market,-0.0007
+Customer Segment,-0.0019

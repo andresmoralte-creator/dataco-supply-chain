@@ -1,0 +1,7 @@
+,auc
+Modelo base (todas las variables),0.7747
+Sin hora del pedido,0.7435
+Sin modo de envío ni días programados,0.5254
+Solo modo de envío y hora,0.7728
+Entrenamiento solo con 2016,0.7731
+Datos a nivel de pedido (no de línea),0.7735

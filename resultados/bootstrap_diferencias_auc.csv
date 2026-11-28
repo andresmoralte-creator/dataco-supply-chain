@@ -1,0 +1,6 @@
+comparacion,dif_media,ic_inf,ic_sup
+LightGBM - Regla modo,0.0288,0.022,0.0359
+Regresión logística - Regla modo,0.0091,0.0029,0.0153
+Random Forest - Regla modo,0.0322,0.0255,0.0383
+LightGBM - Regla modo + corte,-0.0022,-0.0082,0.0036
+Random Forest - Regla modo + corte,0.0012,-0.0042,0.0061
